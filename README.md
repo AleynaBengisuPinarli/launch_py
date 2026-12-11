@@ -31,12 +31,12 @@ Komut satırı argümanları (`hiz1`, `hiz2`) ile çalıştırma:
 Bu görüntüde `ros2 launch launch_py iki_kaplumbaga.launch.py hiz1:=1.2 hiz2:=2.2` komutuyla başlatılan iki `turtlesim_node` penceresi ve iki `daire_param` hareket düğümü görülüyor; `/kt1` ve `/kt2` isim alanlarındaki kaplumbağalar kendi pencerelerinde dairesel yörünge çiziyor.
 
 Bonus — YAML dosyası (`use_yaml:=true`) ile çalıştırma:
-![yaml](kaplumbaga_param.yml.jpeg)
+![yaml](kaplumbaga_param.yaml.jpeg)
 
 Bu görüntüde `ros2 launch launch_py iki_kaplumbaga.launch.py use_yaml:=true` komutuyla çalıştırılan bonus YAML modu görülüyor; düğümler parametrelerini `config/iki_kaplumbaga.yaml` dosyasından okuyarak iki kaplumbağayı ayrı pencerelerde hareket ettiriyor.
 
 `rqt_graph` düğüm ve topic bağlantı grafiği:
-![rqt_graph](graph.png)
+![rqt_graph](graph.jpeg)
 
 Bu `rqt_graph` diyagramında `/kt1` ve `/kt2` isim alanlarının birbirinden izole olduğu açıkça görülüyor; `/kt1/daire_param_1` yalnızca `/kt1/turtle1/cmd_vel` üzerinden `/kt1/sim` düğümüne, `/kt2/daire_param_2` ise yalnızca `/kt2/turtle1/cmd_vel` üzerinden `/kt2/sim` düğümüne bağlanıyor ve isim alanları arasında çapraz bağlantı bulunmuyor.
 
